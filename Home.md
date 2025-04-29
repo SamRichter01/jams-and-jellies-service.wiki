@@ -1,5 +1,14 @@
 Welcome to the jams-and-jellies-service wiki!
 
+# Desired demo flow:
+1. Create a set of items for the store
+2. View the items
+3. Add item to order
+4. View update order
+4. Remove item from order
+5. Check out
+6. View finished order
+
 # CRUD Structure:
 ## Tables
 ### Product
